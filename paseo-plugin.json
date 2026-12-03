@@ -4,5 +4,8 @@
   "description": "Permanently deletes threads and their transcripts a set time after you archive them",
   "requirements": {
     "paseo": ">=0.18.2"
-  }
+  },
+  "media": [
+    "assets/settings.png"
+  ]
 }
